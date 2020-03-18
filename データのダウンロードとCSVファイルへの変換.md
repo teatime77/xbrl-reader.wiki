@@ -12,7 +12,7 @@
 **3** と **4** の処理はGoogle Colaboratory でもできます。  
 処理内容は以下の Jupyter ノートブックをご覧ください。  
   
-[ **3** の処理のノートブック](https://github.com/teatime77/xbrl-reader/blob/master/notebook/make_summary_012.ipynb)  
+[3の処理のノートブック](https://github.com/teatime77/xbrl-reader/blob/master/notebook/make_summary_012.ipynb)  
 [4の処理ノートブック](https://github.com/teatime77/xbrl-reader/blob/master/notebook/make_summary_join.ipynb)  
   
 **1** と **2** の処理手順は以下をご覧ください。  
