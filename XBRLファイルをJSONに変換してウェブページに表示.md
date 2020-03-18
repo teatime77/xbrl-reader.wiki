@@ -1,5 +1,8 @@
 # XBRL Reader
 
+Qiitaの以下の記事で紹介したアプリの操作手順です。  
+[XBRLから上場企業の決算書の情報を得る。](https://qiita.com/teatime77/items/3ed6d4cd27f6440e163a)
+
 1. XBRLファイルをpythonで解析してJSONに変換します。
 2. 変換したJSONをJavascriptで読み込んでウェブページに表示します。
 
