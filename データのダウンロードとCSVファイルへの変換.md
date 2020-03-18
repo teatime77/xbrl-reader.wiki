@@ -13,7 +13,7 @@
 処理内容は以下の Jupyter ノートブックをご覧ください。  
   
 [処理３のノートブック](https://github.com/teatime77/xbrl-reader/blob/master/notebook/make_summary_012.ipynb)  
-[処理４ノートブック](https://github.com/teatime77/xbrl-reader/blob/master/notebook/make_summary_join.ipynb)  
+[処理４のノートブック](https://github.com/teatime77/xbrl-reader/blob/master/notebook/make_summary_join.ipynb)  
   
 以下で **処理１** と **処理２** の手順を説明します。  
 
@@ -80,8 +80,16 @@ python download.py
 python extract.py
 ```
 
-会社ごとにXBRLファイルをまとめたZIPファイルが **XBRL-HOME/zip/extract** に入ります。  
-ファイル容量は5GBくらいです。
-
+会社ごとにXBRLファイルをまとめたZIPファイルが **XBRL-HOME/zip/extract** に入り、サイズは5GBくらいです。  
+  
 これをtarで8つにまとめたファイルが以下にあります。  
-[http://lkzf.info/xbrl/data/extract/extract-0.tar](http://lkzf.info/xbrl/data/extract/extract-0.tar)  
+* [http://lkzf.info/xbrl/data/extract/extract-0.tar](http://lkzf.info/xbrl/data/extract/extract-0.tar)  
+* [http://lkzf.info/xbrl/data/extract/extract-1.tar](http://lkzf.info/xbrl/data/extract/extract-1.tar)  
+* [http://lkzf.info/xbrl/data/extract/extract-2.tar](http://lkzf.info/xbrl/data/extract/extract-2.tar)  
+* [http://lkzf.info/xbrl/data/extract/extract-3.tar](http://lkzf.info/xbrl/data/extract/extract-3.tar)  
+* [http://lkzf.info/xbrl/data/extract/extract-4.tar](http://lkzf.info/xbrl/data/extract/extract-4.tar)  
+* [http://lkzf.info/xbrl/data/extract/extract-5.tar](http://lkzf.info/xbrl/data/extract/extract-5.tar)  
+* [http://lkzf.info/xbrl/data/extract/extract-6.tar](http://lkzf.info/xbrl/data/extract/extract-6.tar)  
+* [http://lkzf.info/xbrl/data/extract/extract-7.tar](http://lkzf.info/xbrl/data/extract/extract-7.tar)  
+
+**処理３** はこのデータを使います。
