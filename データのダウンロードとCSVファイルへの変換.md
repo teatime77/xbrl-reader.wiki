@@ -1,3 +1,16 @@
+アプリは以下の４個のCSVファイルを作ります。
+
+| ファイル名 | 内容 |
+| ------------- | ------------- |
+| **summary-0.csv**  | 報告書の提出日時点の情報  |
+| **summary-1.csv**  | 会計期末時点の情報  |
+| **summary-2.csv**  | 会計期間中の情報  |
+| **summary-join.csv**  | 上記３個のCSVファイルをまとめたもの  |
+
+各CSVファイルの詳細は以下をご覧ください。  
+  
+[コンテキストとCSVファイル](https://github.com/teatime77/xbrl-reader/wiki/%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%81%A8CSV%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB)
+
 ## CSVファイルの作成手順
 以下の４つの処理があります。
 
@@ -21,7 +34,7 @@
 
 **Windows10** で **python 3.7** を使いました。
 
-#### 1. XHTMLのパーサーをインストールします。
+#### 1. pythonのライブラリをインストールします。
 
 XHTMLをパースするのに **lxml** を使っています。  
 [lxml - XML and HTML with Python](https://lxml.de/)  
@@ -60,7 +73,7 @@ XBRL-HOME - python
                           - EdinetcodeDlInfo.csv
 ```
 
-### 処理１ 金融庁のEDINETからZIPファイルをダウンロードします。
+### 処理１． 金融庁のEDINETからZIPファイルをダウンロードします。
 
 **python** フォルダーに移動して **download.py** を実行します。
 
@@ -72,7 +85,7 @@ python download.py
 全上場企業の過去５年分の有価証券報告書、四半期報告書、半期報告書をダウンロードします。  
 ダウンロードしたZIPファイルは **XBRL-HOME/zip/download** に日付別のフォルダーに入ります。
 
-### 処理２ ZIPファイルの中からXBRLファイルを抽出します。
+### 処理２． ZIPファイルの中からXBRLファイルを抽出します。
 
 **python** フォルダーで以下を実行します。
 
@@ -80,7 +93,8 @@ python download.py
 python extract.py
 ```
 
-会社ごとにXBRLファイルをまとめたZIPファイルが **XBRL-HOME/zip/extract** に入り、サイズは5GBくらいです。  
+会社ごとにXBRLファイルをまとめたZIPファイルが **XBRL-HOME/zip/extract** に入ります。  
+サイズは5GBくらいです。  
   
 これをtarで8つにまとめたファイルが以下にあります。  
 * [http://lkzf.info/xbrl/data/extract/extract-0.tar](http://lkzf.info/xbrl/data/extract/extract-0.tar)  
